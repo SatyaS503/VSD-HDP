@@ -122,8 +122,21 @@ GLS, Blocking and Non Blocking
 <img width="2772" height="1456" alt="3DD5AC1D-8977-4DE5-8DF0-A62228E6F1E1" src="https://github.com/user-attachments/assets/b670d9a8-15a2-40a8-b846-26b892ab3409" />
 
 
+Week 3 BabySoC
 
+Pre-synthesis
+<img width="1255" height="782" alt="image" src="https://github.com/user-attachments/assets/a14aeb19-66da-41d3-9f12-41a88baee92e" />
 
+Post Synthesis
+<img width="1257" height="797" alt="image" src="https://github.com/user-attachments/assets/3728db0d-03fb-4955-b11f-f2e259d4afc5" />
+
+<img width="1280" height="791" alt="image" src="https://github.com/user-attachments/assets/5037620a-3749-4215-874e-a57f8027058a" />
+
+<img width="1201" height="791" alt="image" src="https://github.com/user-attachments/assets/16a6ebcd-bf90-4f23-a1b6-f3b44ee1ee3f" />
+
+STA
+
+<img width="1280" height="810" alt="image" src="https://github.com/user-attachments/assets/466983ac-8b47-4abf-b5da-66af0b4c7efc" />
 
 
 
