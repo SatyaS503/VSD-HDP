@@ -138,6 +138,15 @@ STA
 
 <img width="1280" height="810" alt="image" src="https://github.com/user-attachments/assets/466983ac-8b47-4abf-b5da-66af0b4c7efc" />
 
+BabySoC STA
+
+<img width="1147" height="726" alt="image" src="https://github.com/user-attachments/assets/815f5e7b-f0b6-483e-9f07-2021d4b11878" />
+
+
+<img width="1237" height="762" alt="image" src="https://github.com/user-attachments/assets/2b1ac8fc-5570-44b0-bc7a-3d8592e50293" />
+
+
+
 
 
 
